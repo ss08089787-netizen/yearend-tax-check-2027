@@ -1,9 +1,10 @@
 # 2027 연말정산(2026년 귀속) 카드·월세 공제 10초 계산기
 
 무료 정적 웹앱 (순수 HTML/CSS/JS, 빌드 도구·외부 API·서버·개인정보 수집 없음). **무인 수익창고 5호**.
-**상태: 로컬 제작·검증 완료 — GitHub Pages 배포는 다음 단계(이번 작업에서 배포·브라우저 외부 게시 안 함).**
+**상태: 라이브 배포 완료 — GitHub Pages(`main` / `/ (root)`)**
 
-- 예정 라이브 주소: `https://ss08089787-netizen.github.io/yearend-tax-check-2027/`
+- 라이브 주소: `https://ss08089787-netizen.github.io/yearend-tax-check-2027/`
+- 저장소: `https://github.com/ss08089787-netizen/yearend-tax-check-2027`
 - 테마: **와인 로즈(`#9f1239`) + 골드(`#b7791f`)** — 1호 블루, 2호 틸, 3호 바이올렛, 4호 오렌지와 구분. 라이트/다크 모드 지원.
 - 자매 계산기(상호 링크 4개 카드 그리드):
   - 1호 `https://ss08089787-netizen.github.io/vat-check-2027/` — 2027 간이과세자 부가세 10초 계산기
@@ -129,8 +130,8 @@
 - QA 증적 스크린샷: `handoffs/🏭-무인-창고-5호-연말정산-계산기-제작/screenshots/` (390 카드·월세 결과 CTA, 390 다크, 768, 1280 카드·월세·CTA/상호링크, 가이드 표 섹션)
 - OG 이미지 생성 스크립트: `/workspace/tmp/build_og_yearend.py` (PIL + Noto Sans CJK KR, `images` 도구 0콜)
 
-## 다음 단계 (배포 — 이번 작업 범위 밖)
-1. GitHub에 `yearend-tax-check-2027` 저장소(public) 생성 → 이 폴더 내용 push.
-2. Settings → Pages `main` / `/ (root)` 활성화 → `https://ss08089787-netizen.github.io/yearend-tax-check-2027/` 200 확인.
-3. (선택) 1~4호 페이지의 자매 계산기 섹션에 5호 카드 추가 — 이번 작업에서는 1~4호 파일을 수정하지 않았습니다.
+## 배포 기록 (2027-01-01)
+1. GitHub `ss08089787-netizen/yearend-tax-check-2027` public 저장소 생성 → `main` push 완료.
+2. Settings → Pages `main` / `/ (root)` 활성화 → `https://ss08089787-netizen.github.io/yearend-tax-check-2027/` 및 HTML·CSS·JS·OG 자산 200 OK 확인.
+3. 1~4호 페이지의 자매 계산기 섹션에 5호 카드 추가·배포 완료(각 페이지 `cols-4` 그리드, 자산 캐시 쿼리 `?v=20270101b`) — 5×4 상호 링크 클러스터 완성.
 4. 홍보 링크에 `?ref=` 를 붙이면(예: `?ref=thread_0101`, `?ref=kin_0101`) 크몽 CTA 에 UTM 이 자동 부착됩니다. 새 ref 를 쓰려면 `app.js`의 `REF_MAP` 에 한 줄 추가(없는 ref 도 `utm_source={ref}&utm_medium=referral` 로 자동 처리됨).
