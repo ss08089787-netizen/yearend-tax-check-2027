@@ -125,13 +125,18 @@
     return { ref: '', source: 'direct', medium: 'organic', campaign: ATTR_CAMPAIGN };
   }
 
+  var CTA_BASE = {
+    t7: 'https://www.postype.com/@lacointechnote/post/24091010'
+  };
+
   function applyCtaAttribution() {
     var attr = loadAttr();
     $$('a[data-cta]').forEach(function (a) {
       var id = cleanParam(a.getAttribute('data-cta'), 20);
       var place = cleanParam(a.getAttribute('data-cta-place'), 20) || 'cta';
       if (!id) return;
-      a.href = 'https://kmong.com/gig/' + id +
+      var base = CTA_BASE[id] || ('https://kmong.com/gig/' + id);
+      a.href = base +
         '?utm_source=' + encodeURIComponent(attr.source) +
         '&utm_medium=' + encodeURIComponent(attr.medium) +
         '&utm_campaign=' + encodeURIComponent(attr.campaign) +
