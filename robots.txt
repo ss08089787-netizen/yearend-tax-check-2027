@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ss08089787-netizen.github.io/yearend-tax-check-2027/sitemap.xml
